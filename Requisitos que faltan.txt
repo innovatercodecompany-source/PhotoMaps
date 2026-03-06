@@ -1,0 +1,7 @@
+- Arreglar submenú de las ciudades (tiene una caja con opciones pero falta arreglar tema de colores)
+- Codigo python listo pero modificar para que detecte bien las coordenadas.
+- Igualmente aumentar tiempo para que cargue el navegador con el maps (ya lo abre y toma captura)
+
+Java utilizado: 21 (descrgado directamente desde Intelliji)
+
+JavaFX: 21.0.10 LTS (https://gluonhq.com/products/javafx/)
