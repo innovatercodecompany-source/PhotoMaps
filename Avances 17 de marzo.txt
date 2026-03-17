@@ -1,0 +1,5 @@
+-Robot arreglado.
+-Interfaz más sencilla.
+-En proceso los reportes pdf.
+-Dejar los debug para observar posibles fallas a futuro.
+-Uso de API de Local Business de RapidAPI.
